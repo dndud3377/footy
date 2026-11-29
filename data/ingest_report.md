@@ -1,6 +1,6 @@
 # 수집 보고서
 
-- 실행: 2026-11-28T04:44:05+00:00 → 2026-11-28T04:44:16+00:00 (UTC)
+- 실행: 2026-11-29T03:44:41+00:00 → 2026-11-29T03:44:49+00:00 (UTC)
 - 현재 시즌: 2026
 - 수집 11건 / 건너뜀 31건 / 오류 5건
   - ❌ understat EPL 2026: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
@@ -42,20 +42,20 @@
 
 ## 다가오는 경기
 
-- 총 1252경기 (리그별: BUNDESLIGA 215, EPL 269, LALIGA 250, LIGUE1 205, SERIEA 259, UCL 54)
+- 총 1232경기 (리그별: BUNDESLIGA 210, EPL 266, LALIGA 246, LIGUE1 200, SERIEA 256, UCL 54)
 
 | KST | 대회 | 홈 | 원정 | 킥오프 출처 |
 |---|---|---|---|---|
-| 2026-11-28 22:00 | LALIGA | Real Betis | Rayo Vallecano | espn |
-| 2026-11-28 23:00 | SERIEA | Frosinone | Parma Calcio 1913 | espn |
-| 2026-11-28 23:30 | BUNDESLIGA | FC Cologne | Elversberg | espn |
-| 2026-11-28 23:30 | BUNDESLIGA | Hamburger SV | Bayern Munich | espn |
-| 2026-11-28 23:30 | BUNDESLIGA | Mainz 05 | Union Berlin | espn |
-| 2026-11-28 23:30 | BUNDESLIGA | Paderborn | Schalke 04 | espn |
-| 2026-11-29 00:00 | EPL | Leeds | Coventry | espn |
-| 2026-11-29 00:00 | EPL | Manchester United | Brentford | espn |
-| 2026-11-29 00:15 | LALIGA | Malaga | Athletic Club | espn |
-| 2026-11-29 01:15 | LIGUE1 | Angers | Lens | espn |
+| 2026-11-29 20:30 | SERIEA | Udinese | Fiorentina | espn |
+| 2026-11-29 21:00 | EPL | Everton | Liverpool | espn |
+| 2026-11-29 22:00 | LALIGA | Valencia | Osasuna | espn |
+| 2026-11-29 23:00 | SERIEA | Sassuolo | Napoli | espn |
+| 2026-11-29 23:00 | LIGUE1 | Auxerre | Marseille | espn |
+| 2026-11-29 23:05 | EPL | Sunderland | Tottenham | espn |
+| 2026-11-29 23:05 | EPL | Fulham | Bournemouth | espn |
+| 2026-11-29 23:05 | EPL | Brighton | Newcastle United | espn |
+| 2026-11-29 23:05 | EPL | Crystal Palace | Hull | espn |
+| 2026-11-29 23:30 | BUNDESLIGA | Freiburg | RasenBallsport Leipzig | espn |
 
 ## 챔피언스리그
 

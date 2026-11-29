@@ -110,9 +110,9 @@ ext_id,utc_kickoff,status,stage,group,matchday,home_id,home,home_short,away_id,a
 401878755,2026-11-22T16:30Z,FINISHED,2026-27-english-premier-league,,,364,Liverpool,Liverpool,360,Manchester United,Man Utd,4,0,REGULAR
 401879237,2026-11-23T20:00Z,FINISHED,2026-27-english-premier-league,,,337,Brentford,Brentford,368,Everton,Everton,4,0,REGULAR
 401879225,2026-11-27T20:00Z,FINISHED,2026-27-english-premier-league,,,393,Nottingham Forest,Nottm Forest,363,Chelsea,Chelsea,3,2,REGULAR
-401879227,2026-11-28T15:00Z,SCHEDULED,2026-27-english-premier-league,,,357,Leeds United,Leeds,388,Coventry City,Coventry,,,
-401879226,2026-11-28T15:00Z,SCHEDULED,2026-27-english-premier-league,,,360,Manchester United,Man Utd,337,Brentford,Brentford,,,
-401878752,2026-11-28T17:30Z,SCHEDULED,2026-27-english-premier-league,,,373,Ipswich Town,Ipswich,362,Aston Villa,Aston Villa,,,
+401879227,2026-11-28T15:00Z,FINISHED,2026-27-english-premier-league,,,357,Leeds United,Leeds,388,Coventry City,Coventry,3,0,REGULAR
+401879226,2026-11-28T15:00Z,FINISHED,2026-27-english-premier-league,,,360,Manchester United,Man Utd,337,Brentford,Brentford,0,4,REGULAR
+401878752,2026-11-28T17:30Z,FINISHED,2026-27-english-premier-league,,,373,Ipswich Town,Ipswich,362,Aston Villa,Aston Villa,2,2,REGULAR
 401879229,2026-11-29T12:00Z,SCHEDULED,2026-27-english-premier-league,,,368,Everton,Everton,364,Liverpool,Liverpool,,,
 401879224,2026-11-29T14:05Z,SCHEDULED,2026-27-english-premier-league,,,366,Sunderland,Sunderland,367,Tottenham Hotspur,Spurs,,,
 401879228,2026-11-29T14:05Z,SCHEDULED,2026-27-english-premier-league,,,370,Fulham,Fulham,349,AFC Bournemouth,Bournemouth,,,
