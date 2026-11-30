@@ -113,12 +113,12 @@ ext_id,utc_kickoff,status,stage,group,matchday,home_id,home,home_short,away_id,a
 401879227,2026-11-28T15:00Z,FINISHED,2026-27-english-premier-league,,,357,Leeds United,Leeds,388,Coventry City,Coventry,3,0,REGULAR
 401879226,2026-11-28T15:00Z,FINISHED,2026-27-english-premier-league,,,360,Manchester United,Man Utd,337,Brentford,Brentford,0,4,REGULAR
 401878752,2026-11-28T17:30Z,FINISHED,2026-27-english-premier-league,,,373,Ipswich Town,Ipswich,362,Aston Villa,Aston Villa,2,2,REGULAR
-401879229,2026-11-29T12:00Z,SCHEDULED,2026-27-english-premier-league,,,368,Everton,Everton,364,Liverpool,Liverpool,,,
-401879224,2026-11-29T14:05Z,SCHEDULED,2026-27-english-premier-league,,,366,Sunderland,Sunderland,367,Tottenham Hotspur,Spurs,,,
-401879228,2026-11-29T14:05Z,SCHEDULED,2026-27-english-premier-league,,,370,Fulham,Fulham,349,AFC Bournemouth,Bournemouth,,,
-401879231,2026-11-29T14:05Z,SCHEDULED,2026-27-english-premier-league,,,331,Brighton & Hove Albion,Brighton,361,Newcastle United,Newcastle,,,
-401879230,2026-11-29T14:05Z,SCHEDULED,2026-27-english-premier-league,,,384,Crystal Palace,C Palace,306,Hull City,Hull,,,
-401878753,2026-11-29T16:30Z,SCHEDULED,2026-27-english-premier-league,,,359,Arsenal,Arsenal,382,Manchester City,Man City,,,
+401879229,2026-11-29T12:00Z,FINISHED,2026-27-english-premier-league,,,368,Everton,Everton,364,Liverpool,Liverpool,1,1,REGULAR
+401879224,2026-11-29T14:05Z,FINISHED,2026-27-english-premier-league,,,366,Sunderland,Sunderland,367,Tottenham Hotspur,Spurs,0,2,REGULAR
+401879228,2026-11-29T14:05Z,FINISHED,2026-27-english-premier-league,,,370,Fulham,Fulham,349,AFC Bournemouth,Bournemouth,1,2,REGULAR
+401879231,2026-11-29T14:05Z,FINISHED,2026-27-english-premier-league,,,331,Brighton & Hove Albion,Brighton,361,Newcastle United,Newcastle,0,1,REGULAR
+401879230,2026-11-29T14:05Z,FINISHED,2026-27-english-premier-league,,,384,Crystal Palace,C Palace,306,Hull City,Hull,2,3,REGULAR
+401878753,2026-11-29T16:30Z,FINISHED,2026-27-english-premier-league,,,359,Arsenal,Arsenal,382,Manchester City,Man City,2,2,REGULAR
 401879221,2026-12-01T20:00Z,SCHEDULED,2026-27-english-premier-league,,,388,Coventry City,Coventry,373,Ipswich Town,Ipswich,,,
 401879222,2026-12-02T19:30Z,SCHEDULED,2026-27-english-premier-league,,,363,Chelsea,Chelsea,384,Crystal Palace,C Palace,,,
 401879220,2026-12-02T19:30Z,SCHEDULED,2026-27-english-premier-league,,,306,Hull City,Hull,393,Nottingham Forest,Nottm Forest,,,
