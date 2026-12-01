@@ -1,6 +1,6 @@
 # 수집 보고서
 
-- 실행: 2026-11-30T04:14:32+00:00 → 2026-11-30T04:14:50+00:00 (UTC)
+- 실행: 2026-12-01T11:51:11+00:00 → 2026-12-01T11:51:19+00:00 (UTC)
 - 현재 시즌: 2026
 - 수집 11건 / 건너뜀 31건 / 오류 5건
   - ❌ understat EPL 2026: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
@@ -42,20 +42,20 @@
 
 ## 다가오는 경기
 
-- 총 1212경기 (리그별: BUNDESLIGA 207, EPL 260, LALIGA 242, LIGUE1 197, SERIEA 252, UCL 54)
+- 총 1209경기 (리그별: BUNDESLIGA 207, EPL 260, LALIGA 241, LIGUE1 197, SERIEA 250, UCL 54)
 
 | KST | 대회 | 홈 | 원정 | 킥오프 출처 |
 |---|---|---|---|---|
-| 2026-12-01 02:30 | SERIEA | Lecce | Atalanta | espn |
-| 2026-12-01 04:45 | SERIEA | Cagliari | AC Milan | espn |
-| 2026-12-01 05:00 | LALIGA | Espanyol | Getafe | espn |
 | 2026-12-02 05:00 | EPL | Coventry | Ipswich | espn |
 | 2026-12-03 03:00 | LALIGA | Real Sociedad | Real Madrid | espn |
 | 2026-12-03 04:30 | EPL | Manchester City | Leeds | espn |
-| 2026-12-03 04:30 | EPL | Chelsea | Crystal Palace | espn |
-| 2026-12-03 04:30 | EPL | Hull | Nottingham Forest | espn |
 | 2026-12-03 04:30 | EPL | Liverpool | Sunderland | espn |
+| 2026-12-03 04:30 | EPL | Hull | Nottingham Forest | espn |
+| 2026-12-03 04:30 | EPL | Chelsea | Crystal Palace | espn |
+| 2026-12-03 05:15 | EPL | Newcastle United | Manchester United | espn |
 | 2026-12-03 05:15 | EPL | Aston Villa | Everton | espn |
+| 2026-12-03 05:15 | EPL | Bournemouth | Brighton | espn |
+| 2026-12-03 05:15 | EPL | Brentford | Arsenal | espn |
 
 ## 챔피언스리그
 
