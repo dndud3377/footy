@@ -119,7 +119,7 @@ ext_id,utc_kickoff,status,stage,group,matchday,home_id,home,home_short,away_id,a
 401879231,2026-11-29T14:05Z,FINISHED,2026-27-english-premier-league,,,331,Brighton & Hove Albion,Brighton,361,Newcastle United,Newcastle,0,1,REGULAR
 401879230,2026-11-29T14:05Z,FINISHED,2026-27-english-premier-league,,,384,Crystal Palace,C Palace,306,Hull City,Hull,2,3,REGULAR
 401878753,2026-11-29T16:30Z,FINISHED,2026-27-english-premier-league,,,359,Arsenal,Arsenal,382,Manchester City,Man City,2,2,REGULAR
-401879221,2026-12-01T20:00Z,SCHEDULED,2026-27-english-premier-league,,,388,Coventry City,Coventry,373,Ipswich Town,Ipswich,,,
+401879221,2026-12-01T20:00Z,FINISHED,2026-27-english-premier-league,,,388,Coventry City,Coventry,373,Ipswich Town,Ipswich,2,0,REGULAR
 401879222,2026-12-02T19:30Z,SCHEDULED,2026-27-english-premier-league,,,363,Chelsea,Chelsea,384,Crystal Palace,C Palace,,,
 401879220,2026-12-02T19:30Z,SCHEDULED,2026-27-english-premier-league,,,306,Hull City,Hull,393,Nottingham Forest,Nottm Forest,,,
 401879219,2026-12-02T19:30Z,SCHEDULED,2026-27-english-premier-league,,,364,Liverpool,Liverpool,366,Sunderland,Sunderland,,,
