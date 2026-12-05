@@ -1,8 +1,8 @@
 {
-  "started_utc": "2026-12-04T11:32:31+00:00",
+  "started_utc": "2026-12-05T04:22:37+00:00",
   "current_season": 2026,
   "fetched": [
-    "fdcouk EPL 2026: 129",
+    "fdcouk EPL 2026: 130",
     "fdcouk LALIGA 2026: 141",
     "fdcouk BUNDESLIGA 2026: 99",
     "fdcouk SERIEA 2026: 130",
@@ -54,5 +54,5 @@
     "understat SERIEA 2026: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
     "understat LIGUE1 2026: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   ],
-  "finished_utc": "2026-12-04T11:32:42+00:00"
+  "finished_utc": "2026-12-05T04:22:52+00:00"
 }
