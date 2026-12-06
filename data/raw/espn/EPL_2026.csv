@@ -129,13 +129,13 @@ ext_id,utc_kickoff,status,stage,group,matchday,home_id,home,home_short,away_id,a
 401879223,2026-12-02T20:15Z,FINISHED,2026-27-english-premier-league,,,349,AFC Bournemouth,Bournemouth,331,Brighton & Hove Albion,Brighton,0,0,REGULAR
 401878751,2026-12-02T20:15Z,FINISHED,2026-27-english-premier-league,,,362,Aston Villa,Aston Villa,368,Everton,Everton,2,1,REGULAR
 401878749,2026-12-03T20:00Z,FINISHED,2026-27-english-premier-league,,,367,Tottenham Hotspur,Spurs,370,Fulham,Fulham,1,1,REGULAR
-401879213,2026-12-05T12:30Z,SCHEDULED,2026-27-english-premier-league,,,363,Chelsea,Chelsea,364,Liverpool,Liverpool,,,
-401879216,2026-12-05T15:00Z,SCHEDULED,2026-27-english-premier-league,,,349,AFC Bournemouth,Bournemouth,306,Hull City,Hull,,,
-401879215,2026-12-05T15:00Z,SCHEDULED,2026-27-english-premier-league,,,362,Aston Villa,Aston Villa,384,Crystal Palace,C Palace,,,
-401879211,2026-12-05T15:00Z,SCHEDULED,2026-27-english-premier-league,,,357,Leeds United,Leeds,373,Ipswich Town,Ipswich,,,
-401879210,2026-12-05T15:00Z,SCHEDULED,2026-27-english-premier-league,,,360,Manchester United,Man Utd,388,Coventry City,Coventry,,,
-401878747,2026-12-05T17:30Z,SCHEDULED,2026-27-english-premier-league,,,393,Nottingham Forest,Nottm Forest,331,Brighton & Hove Albion,Brighton,,,
-401879214,2026-12-05T20:00Z,SCHEDULED,2026-27-english-premier-league,,,337,Brentford,Brentford,382,Manchester City,Man City,,,
+401879213,2026-12-05T12:30Z,FINISHED,2026-27-english-premier-league,,,363,Chelsea,Chelsea,364,Liverpool,Liverpool,3,0,REGULAR
+401879216,2026-12-05T15:00Z,FINISHED,2026-27-english-premier-league,,,349,AFC Bournemouth,Bournemouth,306,Hull City,Hull,0,2,REGULAR
+401879215,2026-12-05T15:00Z,FINISHED,2026-27-english-premier-league,,,362,Aston Villa,Aston Villa,384,Crystal Palace,C Palace,3,3,REGULAR
+401879211,2026-12-05T15:00Z,FINISHED,2026-27-english-premier-league,,,357,Leeds United,Leeds,373,Ipswich Town,Ipswich,2,1,REGULAR
+401879210,2026-12-05T16:35Z,FINISHED,2026-27-english-premier-league,,,360,Manchester United,Man Utd,388,Coventry City,Coventry,3,1,REGULAR
+401878747,2026-12-05T17:30Z,FINISHED,2026-27-english-premier-league,,,393,Nottingham Forest,Nottm Forest,331,Brighton & Hove Albion,Brighton,0,0,REGULAR
+401879214,2026-12-05T20:00Z,FINISHED,2026-27-english-premier-league,,,337,Brentford,Brentford,382,Manchester City,Man City,1,1,REGULAR
 401879212,2026-12-06T14:00Z,SCHEDULED,2026-27-english-premier-league,,,368,Everton,Everton,370,Fulham,Fulham,,,
 401878748,2026-12-06T14:00Z,SCHEDULED,2026-27-english-premier-league,,,361,Newcastle United,Newcastle,366,Sunderland,Sunderland,,,
 401879209,2026-12-06T16:30Z,SCHEDULED,2026-27-english-premier-league,,,367,Tottenham Hotspur,Spurs,359,Arsenal,Arsenal,,,

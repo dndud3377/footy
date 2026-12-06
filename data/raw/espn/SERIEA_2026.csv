@@ -130,9 +130,9 @@ ext_id,utc_kickoff,status,stage,group,matchday,home_id,home,home_short,away_id,a
 401875095,2026-11-30T17:30Z,FINISHED,2026-27-italian-serie-a,,,113,Lecce,Lecce,105,Atalanta,Atalanta,1,2,REGULAR
 401875019,2026-11-30T19:45Z,FINISHED,2026-27-italian-serie-a,,,2925,Cagliari,Cagliari,103,AC Milan,Milan,0,1,REGULAR
 401874984,2026-12-04T19:45Z,FINISHED,2026-27-italian-serie-a,,,107,Bologna,Bologna,104,AS Roma,AS Roma,1,0,REGULAR
-401874975,2026-12-05T14:00Z,SCHEDULED,2026-27-italian-serie-a,,,4007,Monza,Monza,2572,Como,Como,,,
-401875023,2026-12-05T17:00Z,SCHEDULED,2026-27-italian-serie-a,,,4057,Frosinone,Frosinone,110,Internazionale,Inter Milan,,,
-401874788,2026-12-05T19:45Z,SCHEDULED,2026-27-italian-serie-a,,,114,Napoli,Napoli,113,Lecce,Lecce,,,
+401874975,2026-12-05T14:00Z,FINISHED,2026-27-italian-serie-a,,,4007,Monza,Monza,2572,Como,Como,2,0,REGULAR
+401875023,2026-12-05T17:00Z,FINISHED,2026-27-italian-serie-a,,,4057,Frosinone,Frosinone,110,Internazionale,Inter Milan,4,4,REGULAR
+401874788,2026-12-05T19:45Z,FINISHED,2026-27-italian-serie-a,,,114,Napoli,Napoli,113,Lecce,Lecce,0,1,REGULAR
 401875017,2026-12-06T11:30Z,SCHEDULED,2026-27-italian-serie-a,,,3263,Genoa,Genoa,239,Torino,Torino,,,
 401875029,2026-12-06T14:00Z,SCHEDULED,2026-27-italian-serie-a,,,112,Lazio,Lazio,105,Atalanta,Atalanta,,,
 401875006,2026-12-06T17:00Z,SCHEDULED,2026-27-italian-serie-a,,,111,Juventus,Juventus,118,Udinese,Udinese,,,
