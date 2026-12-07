@@ -1,6 +1,6 @@
 # 수집 보고서
 
-- 실행: 2026-12-06T03:56:38+00:00 → 2026-12-06T03:56:51+00:00 (UTC)
+- 실행: 2026-12-07T04:16:14+00:00 → 2026-12-07T04:16:26+00:00 (UTC)
 - 현재 시즌: 2026
 - 수집 11건 / 건너뜀 31건 / 오류 5건
   - ❌ understat EPL 2026: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
@@ -42,20 +42,20 @@
 
 ## 다가오는 경기
 
-- 총 1168경기 (리그별: BUNDESLIGA 200, EPL 243, LALIGA 234, LIGUE1 191, SERIEA 246, UCL 54)
+- 총 1152경기 (리그별: BUNDESLIGA 198, EPL 240, LALIGA 230, LIGUE1 188, SERIEA 242, UCL 54)
 
 | KST | 대회 | 홈 | 원정 | 킥오프 출처 |
 |---|---|---|---|---|
-| 2026-12-06 20:30 | SERIEA | Genoa | Torino | espn |
-| 2026-12-06 22:00 | LALIGA | Osasuna | Elche | espn |
-| 2026-12-06 23:00 | LIGUE1 | Troyes | Lyon | espn |
-| 2026-12-06 23:00 | SERIEA | Lazio | Atalanta | espn |
-| 2026-12-06 23:00 | EPL | Everton | Fulham | espn |
-| 2026-12-06 23:00 | EPL | Newcastle United | Sunderland | espn |
-| 2026-12-06 23:30 | BUNDESLIGA | Schalke 04 | Borussia Dortmund | espn |
-| 2026-12-07 00:15 | LALIGA | Athletic Club | Real Madrid | espn |
-| 2026-12-07 01:15 | LIGUE1 | Rennes | Brest | espn |
-| 2026-12-07 01:30 | BUNDESLIGA | Elversberg | VfB Stuttgart | espn |
+| 2026-12-08 02:30 | SERIEA | Venezia | Sassuolo | espn |
+| 2026-12-08 04:45 | SERIEA | Fiorentina | Cagliari | espn |
+| 2026-12-08 05:00 | LALIGA | Sevilla | Malaga | espn |
+| 2026-12-09 02:45 | UCL | Viking FK | Feyenoord | espn |
+| 2026-12-09 02:45 | UCL | Villarreal | Sabah | espn |
+| 2026-12-09 05:00 | UCL | Roma | Sporting | espn |
+| 2026-12-09 05:00 | UCL | Napoli | Club Brugge | espn |
+| 2026-12-09 05:00 | UCL | Manchester United | RasenBallsport Leipzig | espn |
+| 2026-12-09 05:00 | UCL | Bayern Munich | Slavia Prague | espn |
+| 2026-12-09 05:00 | UCL | Barcelona | Manchester City | espn |
 
 ## 챔피언스리그
 
