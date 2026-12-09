@@ -89,15 +89,15 @@ ext_id,utc_kickoff,status,stage,group,matchday,home_id,home,home_short,away_id,a
 401915376,2026-11-25T20:00Z,FINISHED,league-phase,,,110,Internazionale,Inter Milan,134,VfB Stuttgart,Stuttgart,2,0,REGULAR
 401915292,2026-11-25T20:00Z,FINISHED,league-phase,,,570,Club Brugge,Club Brugge,364,Liverpool,Liverpool,0,3,REGULAR
 401915291,2026-11-25T20:00Z,FINISHED,league-phase,,,1068,Atlético Madrid,Atlético,510,Viking FK,Viking FK,2,0,REGULAR
-401915290,2026-12-08T17:45Z,SCHEDULED,league-phase,,,510,Viking FK,Viking FK,142,Feyenoord Rotterdam,Feyenoord,,,
-401915372,2026-12-08T17:45Z,SCHEDULED,league-phase,,,102,Villarreal,Villarreal,21922,Sabah FK,Sabah,,,
-401915287,2026-12-08T20:00Z,SCHEDULED,league-phase,,,114,Napoli,Napoli,570,Club Brugge,Club Brugge,,,
-401915371,2026-12-08T20:00Z,SCHEDULED,league-phase,,,360,Manchester United,Man Utd,11420,RB Leipzig,RB Leipzig,,,
-401915284,2026-12-08T20:00Z,SCHEDULED,league-phase,,,132,Bayern Munich,Bayern,494,Slavia Prague,Slavia Prague,,,
-401915285,2026-12-08T20:00Z,SCHEDULED,league-phase,,,83,Barcelona,Barcelona,382,Manchester City,Man City,,,
-401915286,2026-12-08T20:00Z,SCHEDULED,league-phase,,,362,Aston Villa,Aston Villa,160,Paris Saint-Germain,PSG,,,
-401915288,2026-12-08T20:00Z,SCHEDULED,league-phase,,,104,AS Roma,AS Roma,2250,Sporting CP,Sporting,,,
-401915289,2026-12-08T20:00Z,SCHEDULED,league-phase,,,887,AEK Athens,AEK Athens,432,Galatasaray,Galatasaray,,,
+401915290,2026-12-08T17:45Z,FINISHED,league-phase,,,510,Viking FK,Viking FK,142,Feyenoord Rotterdam,Feyenoord,3,2,REGULAR
+401915372,2026-12-08T17:45Z,FINISHED,league-phase,,,102,Villarreal,Villarreal,21922,Sabah FK,Sabah,4,2,REGULAR
+401915287,2026-12-08T20:00Z,FINISHED,league-phase,,,114,Napoli,Napoli,570,Club Brugge,Club Brugge,2,1,REGULAR
+401915371,2026-12-08T20:00Z,FINISHED,league-phase,,,360,Manchester United,Man Utd,11420,RB Leipzig,RB Leipzig,1,1,REGULAR
+401915284,2026-12-08T20:00Z,FINISHED,league-phase,,,132,Bayern Munich,Bayern,494,Slavia Prague,Slavia Prague,3,5,REGULAR
+401915285,2026-12-08T20:00Z,FINISHED,league-phase,,,83,Barcelona,Barcelona,382,Manchester City,Man City,2,1,REGULAR
+401915286,2026-12-08T20:00Z,FINISHED,league-phase,,,362,Aston Villa,Aston Villa,160,Paris Saint-Germain,PSG,1,1,REGULAR
+401915288,2026-12-08T20:00Z,FINISHED,league-phase,,,104,AS Roma,AS Roma,2250,Sporting CP,Sporting,0,0,REGULAR
+401915289,2026-12-08T20:00Z,FINISHED,league-phase,,,887,AEK Athens,AEK Athens,432,Galatasaray,Galatasaray,3,3,REGULAR
 401915283,2026-12-09T17:45Z,SCHEDULED,league-phase,,,244,Real Betis,Betis,2572,Como,Como,,,
 401915282,2026-12-09T17:45Z,SCHEDULED,league-phase,,,521,Slovan Bratislava,S Bratislava,493,Shakhtar Donetsk,Shakhtar,,,
 401915365,2026-12-09T20:00Z,SCHEDULED,league-phase,,,134,VfB Stuttgart,Stuttgart,166,Lille,Lille,,,

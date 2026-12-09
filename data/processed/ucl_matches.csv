@@ -89,15 +89,15 @@ season,ext_source,ext_id,utc_kickoff,status,stage,group,matchday,home,away,hg,ag
 2026,espn,401915374,2026-11-25T20:00Z,FINISHED,league-phase,,,Paris Saint Germain,Roma,2.0,2.0,REGULAR
 2026,espn,401915375,2026-11-25T20:00Z,FINISHED,league-phase,,,Shakhtar,Fenerbahce,0.0,1.0,REGULAR
 2026,espn,401915373,2026-11-25T20:00Z,FINISHED,league-phase,,,Sporting,Manchester United,2.0,2.0,REGULAR
-2026,espn,401915290,2026-12-08T17:45Z,SCHEDULED,league-phase,,,Viking FK,Feyenoord,,,
-2026,espn,401915372,2026-12-08T17:45Z,SCHEDULED,league-phase,,,Villarreal,Sabah,,,
-2026,espn,401915289,2026-12-08T20:00Z,SCHEDULED,league-phase,,,AEK Athens,Galatasaray,,,
-2026,espn,401915288,2026-12-08T20:00Z,SCHEDULED,league-phase,,,Roma,Sporting,,,
-2026,espn,401915286,2026-12-08T20:00Z,SCHEDULED,league-phase,,,Aston Villa,Paris Saint Germain,,,
-2026,espn,401915285,2026-12-08T20:00Z,SCHEDULED,league-phase,,,Barcelona,Manchester City,,,
-2026,espn,401915284,2026-12-08T20:00Z,SCHEDULED,league-phase,,,Bayern Munich,Slavia Prague,,,
-2026,espn,401915371,2026-12-08T20:00Z,SCHEDULED,league-phase,,,Manchester United,RasenBallsport Leipzig,,,
-2026,espn,401915287,2026-12-08T20:00Z,SCHEDULED,league-phase,,,Napoli,Club Brugge,,,
+2026,espn,401915290,2026-12-08T17:45Z,FINISHED,league-phase,,,Viking FK,Feyenoord,3.0,2.0,REGULAR
+2026,espn,401915372,2026-12-08T17:45Z,FINISHED,league-phase,,,Villarreal,Sabah,4.0,2.0,REGULAR
+2026,espn,401915289,2026-12-08T20:00Z,FINISHED,league-phase,,,AEK Athens,Galatasaray,3.0,3.0,REGULAR
+2026,espn,401915288,2026-12-08T20:00Z,FINISHED,league-phase,,,Roma,Sporting,0.0,0.0,REGULAR
+2026,espn,401915286,2026-12-08T20:00Z,FINISHED,league-phase,,,Aston Villa,Paris Saint Germain,1.0,1.0,REGULAR
+2026,espn,401915285,2026-12-08T20:00Z,FINISHED,league-phase,,,Barcelona,Manchester City,2.0,1.0,REGULAR
+2026,espn,401915284,2026-12-08T20:00Z,FINISHED,league-phase,,,Bayern Munich,Slavia Prague,3.0,5.0,REGULAR
+2026,espn,401915371,2026-12-08T20:00Z,FINISHED,league-phase,,,Manchester United,RasenBallsport Leipzig,1.0,1.0,REGULAR
+2026,espn,401915287,2026-12-08T20:00Z,FINISHED,league-phase,,,Napoli,Club Brugge,2.0,1.0,REGULAR
 2026,espn,401915283,2026-12-09T17:45Z,SCHEDULED,league-phase,,,Real Betis,Como,,,
 2026,espn,401915282,2026-12-09T17:45Z,SCHEDULED,league-phase,,,S Bratislava,Shakhtar,,,
 2026,espn,401915281,2026-12-09T20:00Z,SCHEDULED,league-phase,,,LASK Linz,Fenerbahce,,,

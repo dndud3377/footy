@@ -1,6 +1,6 @@
 # 수집 보고서
 
-- 실행: 2026-12-08T08:12:11+00:00 → 2026-12-08T08:12:24+00:00 (UTC)
+- 실행: 2026-12-09T07:41:34+00:00 → 2026-12-09T07:41:41+00:00 (UTC)
 - 현재 시즌: 2026
 - 수집 11건 / 건너뜀 31건 / 오류 5건
   - ❌ understat EPL 2026: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
@@ -42,24 +42,24 @@
 
 ## 다가오는 경기
 
-- 총 1149경기 (리그별: BUNDESLIGA 198, EPL 240, LALIGA 229, LIGUE1 188, SERIEA 240, UCL 54)
+- 총 1140경기 (리그별: BUNDESLIGA 198, EPL 240, LALIGA 229, LIGUE1 188, SERIEA 240, UCL 45)
 
 | KST | 대회 | 홈 | 원정 | 킥오프 출처 |
 |---|---|---|---|---|
-| 2026-12-09 02:45 | UCL | Viking FK | Feyenoord | espn |
-| 2026-12-09 02:45 | UCL | Villarreal | Sabah | espn |
-| 2026-12-09 05:00 | UCL | Barcelona | Manchester City | espn |
-| 2026-12-09 05:00 | UCL | Napoli | Club Brugge | espn |
-| 2026-12-09 05:00 | UCL | Manchester United | RasenBallsport Leipzig | espn |
-| 2026-12-09 05:00 | UCL | Bayern Munich | Slavia Prague | espn |
-| 2026-12-09 05:00 | UCL | Aston Villa | Paris Saint Germain | espn |
-| 2026-12-09 05:00 | UCL | AEK Athens | Galatasaray | espn |
-| 2026-12-09 05:00 | UCL | Roma | Sporting | espn |
+| 2026-12-10 02:45 | UCL | Real Betis | Como | espn |
 | 2026-12-10 02:45 | UCL | S Bratislava | Shakhtar | espn |
+| 2026-12-10 04:00 | LALIGA | Rayo Vallecano | Athletic Club | espn |
+| 2026-12-10 05:00 | UCL | LASK Linz | Fenerbahce | espn |
+| 2026-12-10 05:00 | UCL | Borussia Dortmund | Inter | espn |
+| 2026-12-10 05:00 | UCL | PSV | Atletico Madrid | espn |
+| 2026-12-10 05:00 | UCL | Arsenal | Real Madrid | espn |
+| 2026-12-10 05:00 | UCL | Liverpool | FC Porto | espn |
+| 2026-12-10 05:00 | UCL | VfB Stuttgart | Lille | espn |
+| 2026-12-10 05:00 | UCL | Lens | Bodo/Glimt | espn |
 
 ## 챔피언스리그
 
-- 소스: espn · 전체 144경기, 종료 90경기
+- 소스: espn · 전체 144경기, 종료 99경기
 
 ## Understat 시각 오프셋 (종료 경기, Understat − 일정 소스, 시간)
 
