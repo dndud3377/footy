@@ -98,15 +98,15 @@ season,ext_source,ext_id,utc_kickoff,status,stage,group,matchday,home,away,hg,ag
 2026,espn,401915284,2026-12-08T20:00Z,FINISHED,league-phase,,,Bayern Munich,Slavia Prague,3.0,5.0,REGULAR
 2026,espn,401915371,2026-12-08T20:00Z,FINISHED,league-phase,,,Manchester United,RasenBallsport Leipzig,1.0,1.0,REGULAR
 2026,espn,401915287,2026-12-08T20:00Z,FINISHED,league-phase,,,Napoli,Club Brugge,2.0,1.0,REGULAR
-2026,espn,401915283,2026-12-09T17:45Z,SCHEDULED,league-phase,,,Real Betis,Como,,,
-2026,espn,401915282,2026-12-09T17:45Z,SCHEDULED,league-phase,,,S Bratislava,Shakhtar,,,
-2026,espn,401915281,2026-12-09T20:00Z,SCHEDULED,league-phase,,,LASK Linz,Fenerbahce,,,
-2026,espn,401915368,2026-12-09T20:00Z,SCHEDULED,league-phase,,,Borussia Dortmund,Inter,,,
-2026,espn,401915366,2026-12-09T20:00Z,SCHEDULED,league-phase,,,PSV,Atletico Madrid,,,
-2026,espn,401915367,2026-12-09T20:00Z,SCHEDULED,league-phase,,,Arsenal,Real Madrid,,,
-2026,espn,401915369,2026-12-09T20:00Z,SCHEDULED,league-phase,,,Liverpool,FC Porto,,,
-2026,espn,401915365,2026-12-09T20:00Z,SCHEDULED,league-phase,,,VfB Stuttgart,Lille,,,
-2026,espn,401915370,2026-12-09T20:00Z,SCHEDULED,league-phase,,,Lens,Bodo/Glimt,,,
+2026,espn,401915283,2026-12-09T17:45Z,FINISHED,league-phase,,,Real Betis,Como,0.0,0.0,REGULAR
+2026,espn,401915282,2026-12-09T17:45Z,FINISHED,league-phase,,,S Bratislava,Shakhtar,0.0,3.0,REGULAR
+2026,espn,401915281,2026-12-09T20:00Z,FINISHED,league-phase,,,LASK Linz,Fenerbahce,2.0,2.0,REGULAR
+2026,espn,401915368,2026-12-09T20:00Z,FINISHED,league-phase,,,Borussia Dortmund,Inter,2.0,1.0,REGULAR
+2026,espn,401915366,2026-12-09T20:00Z,FINISHED,league-phase,,,PSV,Atletico Madrid,1.0,1.0,REGULAR
+2026,espn,401915367,2026-12-09T20:00Z,FINISHED,league-phase,,,Arsenal,Real Madrid,2.0,4.0,REGULAR
+2026,espn,401915369,2026-12-09T20:00Z,FINISHED,league-phase,,,Liverpool,FC Porto,1.0,2.0,REGULAR
+2026,espn,401915365,2026-12-09T20:00Z,FINISHED,league-phase,,,VfB Stuttgart,Lille,0.0,1.0,REGULAR
+2026,espn,401915370,2026-12-09T20:00Z,FINISHED,league-phase,,,Lens,Bodo/Glimt,4.0,0.0,REGULAR
 2026,espn,401915364,2027-01-19T17:45Z,SCHEDULED,league-phase,,,Bodo/Glimt,Atletico Madrid,,,
 2026,espn,401915363,2027-01-19T17:45Z,SCHEDULED,league-phase,,,Galatasaray,Feyenoord,,,
 2026,espn,401915362,2027-01-19T20:00Z,SCHEDULED,league-phase,,,AEK Athens,Roma,,,

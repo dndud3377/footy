@@ -1,6 +1,6 @@
 # 수집 보고서
 
-- 실행: 2026-12-09T07:41:34+00:00 → 2026-12-09T07:41:41+00:00 (UTC)
+- 실행: 2026-12-10T11:17:36+00:00 → 2026-12-10T11:17:51+00:00 (UTC)
 - 현재 시즌: 2026
 - 수집 11건 / 건너뜀 31건 / 오류 5건
   - ❌ understat EPL 2026: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
@@ -42,24 +42,24 @@
 
 ## 다가오는 경기
 
-- 총 1140경기 (리그별: BUNDESLIGA 198, EPL 240, LALIGA 229, LIGUE1 188, SERIEA 240, UCL 45)
+- 총 1130경기 (리그별: BUNDESLIGA 198, EPL 240, LALIGA 228, LIGUE1 188, SERIEA 240, UCL 36)
 
 | KST | 대회 | 홈 | 원정 | 킥오프 출처 |
 |---|---|---|---|---|
-| 2026-12-10 02:45 | UCL | Real Betis | Como | espn |
-| 2026-12-10 02:45 | UCL | S Bratislava | Shakhtar | espn |
-| 2026-12-10 04:00 | LALIGA | Rayo Vallecano | Athletic Club | espn |
-| 2026-12-10 05:00 | UCL | LASK Linz | Fenerbahce | espn |
-| 2026-12-10 05:00 | UCL | Borussia Dortmund | Inter | espn |
-| 2026-12-10 05:00 | UCL | PSV | Atletico Madrid | espn |
-| 2026-12-10 05:00 | UCL | Arsenal | Real Madrid | espn |
-| 2026-12-10 05:00 | UCL | Liverpool | FC Porto | espn |
-| 2026-12-10 05:00 | UCL | VfB Stuttgart | Lille | espn |
-| 2026-12-10 05:00 | UCL | Lens | Bodo/Glimt | espn |
+| 2026-12-12 04:30 | BUNDESLIGA | Hamburger SV | Schalke 04 | espn |
+| 2026-12-12 04:45 | SERIEA | Udinese | Frosinone | espn |
+| 2026-12-12 04:45 | LIGUE1 | Auxerre | Toulouse | espn |
+| 2026-12-12 05:00 | LALIGA | Elche | Sevilla | espn |
+| 2026-12-12 22:00 | LALIGA | Levante | Alaves | espn |
+| 2026-12-12 23:00 | SERIEA | Cagliari | Venezia | espn |
+| 2026-12-12 23:30 | BUNDESLIGA | VfB Stuttgart | Union Berlin | espn |
+| 2026-12-12 23:30 | BUNDESLIGA | Borussia Dortmund | Augsburg | espn |
+| 2026-12-12 23:30 | BUNDESLIGA | FC Cologne | RasenBallsport Leipzig | espn |
+| 2026-12-12 23:30 | BUNDESLIGA | Paderborn | Elversberg | espn |
 
 ## 챔피언스리그
 
-- 소스: espn · 전체 144경기, 종료 99경기
+- 소스: espn · 전체 144경기, 종료 108경기
 
 ## Understat 시각 오프셋 (종료 경기, Understat − 일정 소스, 시간)
 

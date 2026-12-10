@@ -98,15 +98,15 @@ ext_id,utc_kickoff,status,stage,group,matchday,home_id,home,home_short,away_id,a
 401915286,2026-12-08T20:00Z,FINISHED,league-phase,,,362,Aston Villa,Aston Villa,160,Paris Saint-Germain,PSG,1,1,REGULAR
 401915288,2026-12-08T20:00Z,FINISHED,league-phase,,,104,AS Roma,AS Roma,2250,Sporting CP,Sporting,0,0,REGULAR
 401915289,2026-12-08T20:00Z,FINISHED,league-phase,,,887,AEK Athens,AEK Athens,432,Galatasaray,Galatasaray,3,3,REGULAR
-401915283,2026-12-09T17:45Z,SCHEDULED,league-phase,,,244,Real Betis,Betis,2572,Como,Como,,,
-401915282,2026-12-09T17:45Z,SCHEDULED,league-phase,,,521,Slovan Bratislava,S Bratislava,493,Shakhtar Donetsk,Shakhtar,,,
-401915365,2026-12-09T20:00Z,SCHEDULED,league-phase,,,134,VfB Stuttgart,Stuttgart,166,Lille,Lille,,,
-401915369,2026-12-09T20:00Z,SCHEDULED,league-phase,,,364,Liverpool,Liverpool,437,FC Porto,FC Porto,,,
-401915370,2026-12-09T20:00Z,SCHEDULED,league-phase,,,175,Lens,Lens,2980,Bodo/Glimt,Bodo/Glimt,,,
-401915366,2026-12-09T20:00Z,SCHEDULED,league-phase,,,148,PSV Eindhoven,PSV,1068,Atlético Madrid,Atlético,,,
-401915368,2026-12-09T20:00Z,SCHEDULED,league-phase,,,124,Borussia Dortmund,Dortmund,110,Internazionale,Inter Milan,,,
-401915367,2026-12-09T20:00Z,SCHEDULED,league-phase,,,359,Arsenal,Arsenal,86,Real Madrid,Real Madrid,,,
-401915281,2026-12-09T20:00Z,SCHEDULED,league-phase,,,4411,LASK Linz,LASK Linz,436,Fenerbahce,Fenerbahce,,,
+401915283,2026-12-09T17:45Z,FINISHED,league-phase,,,244,Real Betis,Betis,2572,Como,Como,0,0,REGULAR
+401915282,2026-12-09T17:45Z,FINISHED,league-phase,,,521,Slovan Bratislava,S Bratislava,493,Shakhtar Donetsk,Shakhtar,0,3,REGULAR
+401915365,2026-12-09T20:00Z,FINISHED,league-phase,,,134,VfB Stuttgart,Stuttgart,166,Lille,Lille,0,1,REGULAR
+401915369,2026-12-09T20:00Z,FINISHED,league-phase,,,364,Liverpool,Liverpool,437,FC Porto,FC Porto,1,2,REGULAR
+401915370,2026-12-09T20:00Z,FINISHED,league-phase,,,175,Lens,Lens,2980,Bodo/Glimt,Bodo/Glimt,4,0,REGULAR
+401915366,2026-12-09T20:00Z,FINISHED,league-phase,,,148,PSV Eindhoven,PSV,1068,Atlético Madrid,Atlético,1,1,REGULAR
+401915368,2026-12-09T20:00Z,FINISHED,league-phase,,,124,Borussia Dortmund,Dortmund,110,Internazionale,Inter Milan,2,1,REGULAR
+401915367,2026-12-09T20:00Z,FINISHED,league-phase,,,359,Arsenal,Arsenal,86,Real Madrid,Real Madrid,2,4,REGULAR
+401915281,2026-12-09T20:00Z,FINISHED,league-phase,,,4411,LASK Linz,LASK Linz,436,Fenerbahce,Fenerbahce,2,2,REGULAR
 401915364,2027-01-19T17:45Z,SCHEDULED,league-phase,,,2980,Bodo/Glimt,Bodo/Glimt,1068,Atlético Madrid,Atlético,,,
 401915363,2027-01-19T17:45Z,SCHEDULED,league-phase,,,432,Galatasaray,Galatasaray,142,Feyenoord Rotterdam,Feyenoord,,,
 401915359,2027-01-19T20:00Z,SCHEDULED,league-phase,,,134,VfB Stuttgart,Stuttgart,570,Club Brugge,Club Brugge,,,
