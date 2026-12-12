@@ -1,6 +1,6 @@
 # 수집 보고서
 
-- 실행: 2026-12-11T12:02:10+00:00 → 2026-12-11T12:02:23+00:00 (UTC)
+- 실행: 2026-12-12T12:19:44+00:00 → 2026-12-12T12:19:51+00:00 (UTC)
 - 현재 시즌: 2026
 - 수집 11건 / 건너뜀 31건 / 오류 5건
   - ❌ understat EPL 2026: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
@@ -42,20 +42,20 @@
 
 ## 다가오는 경기
 
-- 총 1130경기 (리그별: BUNDESLIGA 198, EPL 240, LALIGA 228, LIGUE1 188, SERIEA 240, UCL 36)
+- 총 1126경기 (리그별: BUNDESLIGA 197, EPL 240, LALIGA 227, LIGUE1 187, SERIEA 239, UCL 36)
 
 | KST | 대회 | 홈 | 원정 | 킥오프 출처 |
 |---|---|---|---|---|
-| 2026-12-12 04:30 | BUNDESLIGA | Hamburger SV | Schalke 04 | espn |
-| 2026-12-12 04:45 | SERIEA | Udinese | Frosinone | espn |
-| 2026-12-12 04:45 | LIGUE1 | Auxerre | Toulouse | espn |
-| 2026-12-12 05:00 | LALIGA | Elche | Sevilla | espn |
 | 2026-12-12 22:00 | LALIGA | Levante | Alaves | espn |
 | 2026-12-12 23:00 | SERIEA | Cagliari | Venezia | espn |
-| 2026-12-12 23:30 | BUNDESLIGA | VfB Stuttgart | Union Berlin | espn |
 | 2026-12-12 23:30 | BUNDESLIGA | Borussia Dortmund | Augsburg | espn |
 | 2026-12-12 23:30 | BUNDESLIGA | FC Cologne | RasenBallsport Leipzig | espn |
 | 2026-12-12 23:30 | BUNDESLIGA | Paderborn | Elversberg | espn |
+| 2026-12-12 23:30 | BUNDESLIGA | VfB Stuttgart | Union Berlin | espn |
+| 2026-12-13 00:00 | EPL | Fulham | Brentford | espn |
+| 2026-12-13 00:00 | EPL | Ipswich | Newcastle United | espn |
+| 2026-12-13 00:00 | EPL | Liverpool | Leeds | espn |
+| 2026-12-13 00:15 | LALIGA | Villarreal | Rayo Vallecano | espn |
 
 ## 챔피언스리그
 
