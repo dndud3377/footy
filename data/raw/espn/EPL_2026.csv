@@ -139,10 +139,10 @@ ext_id,utc_kickoff,status,stage,group,matchday,home_id,home,home_short,away_id,a
 401879212,2026-12-06T14:00Z,FINISHED,2026-27-english-premier-league,,,368,Everton,Everton,370,Fulham,Fulham,2,2,REGULAR
 401878748,2026-12-06T14:00Z,FINISHED,2026-27-english-premier-league,,,361,Newcastle United,Newcastle,366,Sunderland,Sunderland,0,1,REGULAR
 401879209,2026-12-06T16:30Z,FINISHED,2026-27-english-premier-league,,,367,Tottenham Hotspur,Spurs,359,Arsenal,Arsenal,1,1,REGULAR
-401878743,2026-12-12T15:00Z,SCHEDULED,2026-27-english-premier-league,,,364,Liverpool,Liverpool,357,Leeds United,Leeds,,,
-401878744,2026-12-12T15:00Z,SCHEDULED,2026-27-english-premier-league,,,373,Ipswich Town,Ipswich,361,Newcastle United,Newcastle,,,
-401879206,2026-12-12T15:00Z,SCHEDULED,2026-27-english-premier-league,,,370,Fulham,Fulham,337,Brentford,Brentford,,,
-401878742,2026-12-12T17:30Z,SCHEDULED,2026-27-english-premier-league,,,382,Manchester City,Man City,363,Chelsea,Chelsea,,,
+401878743,2026-12-12T15:00Z,FINISHED,2026-27-english-premier-league,,,364,Liverpool,Liverpool,357,Leeds United,Leeds,0,0,REGULAR
+401878744,2026-12-12T15:00Z,FINISHED,2026-27-english-premier-league,,,373,Ipswich Town,Ipswich,361,Newcastle United,Newcastle,0,3,REGULAR
+401879206,2026-12-12T15:00Z,FINISHED,2026-27-english-premier-league,,,370,Fulham,Fulham,337,Brentford,Brentford,0,2,REGULAR
+401878742,2026-12-12T17:30Z,FINISHED,2026-27-english-premier-league,,,382,Manchester City,Man City,363,Chelsea,Chelsea,3,3,REGULAR
 401878746,2026-12-13T14:00Z,SCHEDULED,2026-27-english-premier-league,,,359,Arsenal,Arsenal,349,AFC Bournemouth,Bournemouth,,,
 401878745,2026-12-13T14:00Z,SCHEDULED,2026-27-english-premier-league,,,331,Brighton & Hove Albion,Brighton,368,Everton,Everton,,,
 401878741,2026-12-13T14:00Z,SCHEDULED,2026-27-english-premier-league,,,366,Sunderland,Sunderland,393,Nottingham Forest,Nottm Forest,,,
