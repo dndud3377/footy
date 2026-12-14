@@ -143,10 +143,10 @@ ext_id,utc_kickoff,status,stage,group,matchday,home_id,home,home_short,away_id,a
 401874820,2026-12-12T14:00Z,FINISHED,2026-27-italian-serie-a,,,2925,Cagliari,Cagliari,17530,Venezia,Venezia,0,0,REGULAR
 401874982,2026-12-12T17:00Z,FINISHED,2026-27-italian-serie-a,,,113,Lecce,Lecce,3997,Sassuolo,Sassuolo,0,1,REGULAR
 401874821,2026-12-12T19:45Z,FINISHED,2026-27-italian-serie-a,,,2572,Como,Como,107,Bologna,Bologna,2,1,REGULAR
-401875007,2026-12-13T11:30Z,SCHEDULED,2026-27-italian-serie-a,,,112,Lazio,Lazio,104,AS Roma,AS Roma,,,
-401874766,2026-12-13T14:00Z,SCHEDULED,2026-27-italian-serie-a,,,110,Internazionale,Inter Milan,239,Torino,Torino,,,
-401874761,2026-12-13T17:00Z,SCHEDULED,2026-27-italian-serie-a,,,115,Parma,Parma,109,Fiorentina,Fiorentina,,,
-401875028,2026-12-13T19:45Z,SCHEDULED,2026-27-italian-serie-a,,,114,Napoli,Napoli,103,AC Milan,Milan,,,
+401875007,2026-12-13T11:30Z,FINISHED,2026-27-italian-serie-a,,,112,Lazio,Lazio,104,AS Roma,AS Roma,2,1,REGULAR
+401874766,2026-12-13T14:00Z,FINISHED,2026-27-italian-serie-a,,,110,Internazionale,Inter Milan,239,Torino,Torino,3,3,REGULAR
+401874761,2026-12-13T17:00Z,FINISHED,2026-27-italian-serie-a,,,115,Parma,Parma,109,Fiorentina,Fiorentina,1,0,REGULAR
+401875028,2026-12-13T19:45Z,FINISHED,2026-27-italian-serie-a,,,114,Napoli,Napoli,103,AC Milan,Milan,1,1,REGULAR
 401875032,2026-12-14T17:30Z,SCHEDULED,2026-27-italian-serie-a,,,105,Atalanta,Atalanta,3263,Genoa,Genoa,,,
 401874783,2026-12-14T19:45Z,SCHEDULED,2026-27-italian-serie-a,,,111,Juventus,Juventus,4007,Monza,Monza,,,
 401875016,2026-12-18T17:30Z,SCHEDULED,2026-27-italian-serie-a,,,4057,Frosinone,Frosinone,112,Lazio,Lazio,,,

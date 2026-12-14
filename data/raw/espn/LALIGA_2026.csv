@@ -156,10 +156,10 @@ ext_id,utc_kickoff,status,stage,group,matchday,home_id,home,home_short,away_id,a
 401882767,2026-12-12T15:15Z,FINISHED,2026-27-laliga,,,102,Villarreal,Villarreal,101,Rayo Vallecano,Rayo,2,0,REGULAR
 401882770,2026-12-12T17:30Z,FINISHED,2026-27-laliga,,,99,Málaga,Málaga,83,Barcelona,Barcelona,0,6,REGULAR
 401882775,2026-12-12T20:00Z,FINISHED,2026-27-laliga,,,244,Real Betis,Betis,87,Racing Santander,Racing,1,1,REGULAR
-401882776,2026-12-13T13:00Z,SCHEDULED,2026-27-laliga,,,1068,Atlético Madrid,Atlético,94,Valencia,Valencia,,,
-401882774,2026-12-13T15:15Z,SCHEDULED,2026-27-laliga,,,90,Deportivo,Deportivo,93,Athletic Club,Athletic,,,
-401882768,2026-12-13T17:30Z,SCHEDULED,2026-27-laliga,,,89,Real Sociedad,Real Sociedad,2922,Getafe,Getafe,,,
-401882769,2026-12-13T20:00Z,SCHEDULED,2026-27-laliga,,,86,Real Madrid,Real Madrid,97,Osasuna,Osasuna,,,
+401882776,2026-12-13T13:00Z,FINISHED,2026-27-laliga,,,1068,Atlético Madrid,Atlético,94,Valencia,Valencia,2,2,REGULAR
+401882774,2026-12-13T15:15Z,FINISHED,2026-27-laliga,,,90,Deportivo,Deportivo,93,Athletic Club,Athletic,1,1,REGULAR
+401882768,2026-12-13T17:30Z,FINISHED,2026-27-laliga,,,89,Real Sociedad,Real Sociedad,2922,Getafe,Getafe,2,0,REGULAR
+401882769,2026-12-13T20:00Z,FINISHED,2026-27-laliga,,,86,Real Madrid,Real Madrid,97,Osasuna,Osasuna,5,0,REGULAR
 401882772,2026-12-14T20:00Z,SCHEDULED,2026-27-laliga,,,88,Espanyol,Espanyol,85,Celta Vigo,Celta Vigo,,,
 401882758,2026-12-19T13:00Z,SCHEDULED,2026-27-laliga,,,243,Sevilla,Sevilla,87,Racing Santander,Racing,,,
 401882757,2026-12-19T15:15Z,SCHEDULED,2026-27-laliga,,,94,Valencia,Valencia,88,Espanyol,Espanyol,,,
