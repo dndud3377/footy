@@ -1,6 +1,6 @@
 # 수집 보고서
 
-- 실행: 2026-12-18T02:19:38+00:00 → 2026-12-18T02:19:48+00:00 (UTC)
+- 실행: 2026-12-19T02:10:37+00:00 → 2026-12-19T02:10:52+00:00 (UTC)
 - 현재 시즌: 2026
 - 수집 11건 / 건너뜀 31건 / 오류 5건
   - ❌ understat EPL 2026: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
@@ -42,20 +42,20 @@
 
 ## 다가오는 경기
 
-- 총 1082경기 (리그별: BUNDESLIGA 189, EPL 230, LALIGA 218, LIGUE1 179, SERIEA 230, UCL 36)
+- 총 1079경기 (리그별: BUNDESLIGA 188, EPL 230, LALIGA 218, LIGUE1 179, SERIEA 228, UCL 36)
 
 | KST | 대회 | 홈 | 원정 | 킥오프 출처 |
 |---|---|---|---|---|
-| 2026-12-19 02:30 | SERIEA | Frosinone | Lazio | espn |
-| 2026-12-19 04:30 | BUNDESLIGA | Bayern Munich | Werder Bremen | espn |
-| 2026-12-19 04:45 | SERIEA | Lecce | Inter | espn |
 | 2026-12-19 21:30 | EPL | Brentford | Newcastle United | espn |
 | 2026-12-19 22:00 | LALIGA | Sevilla | Racing Santander | espn |
 | 2026-12-19 23:00 | SERIEA | Sassuolo | Parma Calcio 1913 | espn |
-| 2026-12-19 23:30 | BUNDESLIGA | Elversberg | Hamburger SV | espn |
-| 2026-12-19 23:30 | BUNDESLIGA | Bayer Leverkusen | Eintracht Frankfurt | espn |
 | 2026-12-19 23:30 | BUNDESLIGA | Augsburg | Paderborn | espn |
+| 2026-12-19 23:30 | BUNDESLIGA | Bayer Leverkusen | Eintracht Frankfurt | espn |
+| 2026-12-19 23:30 | BUNDESLIGA | Elversberg | Hamburger SV | espn |
 | 2026-12-19 23:30 | BUNDESLIGA | Mainz 05 | FC Cologne | espn |
+| 2026-12-20 00:00 | EPL | Manchester City | Hull | espn |
+| 2026-12-20 00:00 | EPL | Bournemouth | Coventry | espn |
+| 2026-12-20 00:00 | EPL | Leeds | Fulham | espn |
 
 ## 챔피언스리그
 
