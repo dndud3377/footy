@@ -1,6 +1,6 @@
 # 수집 보고서
 
-- 실행: 2026-12-19T02:10:37+00:00 → 2026-12-19T02:10:52+00:00 (UTC)
+- 실행: 2026-12-20T01:55:49+00:00 → 2026-12-20T01:56:05+00:00 (UTC)
 - 현재 시즌: 2026
 - 수집 11건 / 건너뜀 31건 / 오류 5건
   - ❌ understat EPL 2026: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
@@ -42,20 +42,20 @@
 
 ## 다가오는 경기
 
-- 총 1079경기 (리그별: BUNDESLIGA 188, EPL 230, LALIGA 218, LIGUE1 179, SERIEA 228, UCL 36)
+- 총 1062경기 (리그별: BUNDESLIGA 183, EPL 225, LALIGA 214, LIGUE1 179, SERIEA 225, UCL 36)
 
 | KST | 대회 | 홈 | 원정 | 킥오프 출처 |
 |---|---|---|---|---|
-| 2026-12-19 21:30 | EPL | Brentford | Newcastle United | espn |
-| 2026-12-19 22:00 | LALIGA | Sevilla | Racing Santander | espn |
-| 2026-12-19 23:00 | SERIEA | Sassuolo | Parma Calcio 1913 | espn |
-| 2026-12-19 23:30 | BUNDESLIGA | Augsburg | Paderborn | espn |
-| 2026-12-19 23:30 | BUNDESLIGA | Bayer Leverkusen | Eintracht Frankfurt | espn |
-| 2026-12-19 23:30 | BUNDESLIGA | Elversberg | Hamburger SV | espn |
-| 2026-12-19 23:30 | BUNDESLIGA | Mainz 05 | FC Cologne | espn |
-| 2026-12-20 00:00 | EPL | Manchester City | Hull | espn |
-| 2026-12-20 00:00 | EPL | Bournemouth | Coventry | espn |
-| 2026-12-20 00:00 | EPL | Leeds | Fulham | espn |
+| 2026-12-20 20:30 | SERIEA | Fiorentina | Bologna | espn |
+| 2026-12-20 22:00 | LALIGA | Rayo Vallecano | Malaga | espn |
+| 2026-12-20 23:00 | EPL | Sunderland | Crystal Palace | espn |
+| 2026-12-20 23:00 | EPL | Nottingham Forest | Everton | espn |
+| 2026-12-20 23:00 | EPL | Brighton | Ipswich | espn |
+| 2026-12-20 23:00 | SERIEA | Torino | Cagliari | espn |
+| 2026-12-20 23:00 | SERIEA | Venezia | Monza | espn |
+| 2026-12-20 23:30 | BUNDESLIGA | Freiburg | VfB Stuttgart | espn |
+| 2026-12-21 00:15 | LALIGA | Celta Vigo | Atletico Madrid | espn |
+| 2026-12-21 01:30 | BUNDESLIGA | Union Berlin | Hoffenheim | espn |
 
 ## 챔피언스리그
 

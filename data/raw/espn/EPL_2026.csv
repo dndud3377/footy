@@ -149,11 +149,11 @@ ext_id,utc_kickoff,status,stage,group,matchday,home_id,home,home_short,away_id,a
 401879208,2026-12-13T16:30Z,FINISHED,2026-27-english-premier-league,,,388,Coventry City,Coventry,362,Aston Villa,Aston Villa,0,6,REGULAR
 401879207,2026-12-13T19:00Z,FINISHED,2026-27-english-premier-league,,,384,Crystal Palace,C Palace,360,Manchester United,Man Utd,2,1,REGULAR
 401879205,2026-12-14T20:00Z,FINISHED,2026-27-english-premier-league,,,306,Hull City,Hull,367,Tottenham Hotspur,Spurs,2,0,REGULAR
-401879203,2026-12-19T12:30Z,SCHEDULED,2026-27-english-premier-league,,,337,Brentford,Brentford,361,Newcastle United,Newcastle,,,
-401879201,2026-12-19T15:00Z,SCHEDULED,2026-27-english-premier-league,,,357,Leeds United,Leeds,370,Fulham,Fulham,,,
-401879199,2026-12-19T15:00Z,SCHEDULED,2026-27-english-premier-league,,,382,Manchester City,Man City,306,Hull City,Hull,,,
-401878740,2026-12-19T15:00Z,SCHEDULED,2026-27-english-premier-league,,,349,AFC Bournemouth,Bournemouth,388,Coventry City,Coventry,,,
-401879200,2026-12-19T17:30Z,SCHEDULED,2026-27-english-premier-league,,,364,Liverpool,Liverpool,367,Tottenham Hotspur,Spurs,,,
+401879203,2026-12-19T12:30Z,FINISHED,2026-27-english-premier-league,,,337,Brentford,Brentford,361,Newcastle United,Newcastle,1,4,REGULAR
+401879201,2026-12-19T15:00Z,FINISHED,2026-27-english-premier-league,,,357,Leeds United,Leeds,370,Fulham,Fulham,3,0,REGULAR
+401879199,2026-12-19T15:00Z,FINISHED,2026-27-english-premier-league,,,382,Manchester City,Man City,306,Hull City,Hull,2,1,REGULAR
+401878740,2026-12-19T15:00Z,FINISHED,2026-27-english-premier-league,,,349,AFC Bournemouth,Bournemouth,388,Coventry City,Coventry,1,1,REGULAR
+401879200,2026-12-19T17:30Z,FINISHED,2026-27-english-premier-league,,,364,Liverpool,Liverpool,367,Tottenham Hotspur,Spurs,2,1,REGULAR
 401878739,2026-12-20T14:00Z,SCHEDULED,2026-27-english-premier-league,,,331,Brighton & Hove Albion,Brighton,373,Ipswich Town,Ipswich,,,
 401879198,2026-12-20T14:00Z,SCHEDULED,2026-27-english-premier-league,,,393,Nottingham Forest,Nottm Forest,368,Everton,Everton,,,
 401878738,2026-12-20T14:00Z,SCHEDULED,2026-27-english-premier-league,,,366,Sunderland,Sunderland,384,Crystal Palace,C Palace,,,
