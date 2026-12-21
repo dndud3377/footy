@@ -122,9 +122,9 @@ ext_id,utc_kickoff,status,stage,group,matchday,home_id,home,home_short,away_id,a
 401884695,2026-12-19T14:30Z,FINISHED,2026-27-german-bundesliga,,,2950,Mainz,Mainz,122,FC Cologne,Cologne,2,2,REGULAR
 401884692,2026-12-19T14:30Z,FINISHED,2026-27-german-bundesliga,,,10388,SV Elversberg,Elversberg,127,Hamburg SV,Hamburg,1,1,REGULAR
 401884699,2026-12-19T17:30Z,FINISHED,2026-27-german-bundesliga,,,11420,RB Leipzig,RB Leipzig,124,Borussia Dortmund,Dortmund,2,0,REGULAR
-401884697,2026-12-20T14:30Z,SCHEDULED,2026-27-german-bundesliga,,,126,SC Freiburg,Freiburg,134,VfB Stuttgart,Stuttgart,,,
-401884694,2026-12-20T16:30Z,SCHEDULED,2026-27-german-bundesliga,,,598,1. FC Union Berlin,Union Berlin,7911,TSG Hoffenheim,Hoffenheim,,,
-401884693,2026-12-20T18:30Z,SCHEDULED,2026-27-german-bundesliga,,,133,Schalke 04,Schalke,268,Borussia Mönchengladbach,Gladbach,,,
+401884697,2026-12-20T14:30Z,FINISHED,2026-27-german-bundesliga,,,126,SC Freiburg,Freiburg,134,VfB Stuttgart,Stuttgart,2,1,REGULAR
+401884694,2026-12-20T16:30Z,FINISHED,2026-27-german-bundesliga,,,598,1. FC Union Berlin,Union Berlin,7911,TSG Hoffenheim,Hoffenheim,1,5,REGULAR
+401884693,2026-12-20T18:30Z,FINISHED,2026-27-german-bundesliga,,,133,Schalke 04,Schalke,268,Borussia Mönchengladbach,Gladbach,2,1,REGULAR
 401884691,2027-01-08T19:30Z,SCHEDULED,2026-27-german-bundesliga,,,124,Borussia Dortmund,Dortmund,2950,Mainz,Mainz,,,
 401884689,2027-01-09T14:30Z,SCHEDULED,2026-27-german-bundesliga,,,7911,TSG Hoffenheim,Hoffenheim,10388,SV Elversberg,Elversberg,,,
 401884683,2027-01-09T14:30Z,SCHEDULED,2026-27-german-bundesliga,,,3307,SC Paderborn 07,Paderborn,11420,RB Leipzig,RB Leipzig,,,
