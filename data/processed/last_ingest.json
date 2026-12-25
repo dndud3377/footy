@@ -1,5 +1,5 @@
 {
-  "started_utc": "2026-12-24T03:14:56+00:00",
+  "started_utc": "2026-12-25T03:06:29+00:00",
   "current_season": 2026,
   "fetched": [
     "fdcouk EPL 2026: 160",
@@ -54,5 +54,5 @@
     "understat SERIEA 2026: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
     "understat LIGUE1 2026: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
   ],
-  "finished_utc": "2026-12-24T03:15:11+00:00"
+  "finished_utc": "2026-12-25T03:06:41+00:00"
 }
