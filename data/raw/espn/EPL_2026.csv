@@ -179,7 +179,7 @@ ext_id,utc_kickoff,status,stage,group,matchday,home_id,home,home_short,away_id,a
 401879193,2026-12-30T19:30Z,FINISHED,2026-27-english-premier-league,,,384,Crystal Palace,C Palace,349,AFC Bournemouth,Bournemouth,0,2,REGULAR
 401879194,2026-12-30T20:15Z,FINISHED,2026-27-english-premier-league,,,362,Aston Villa,Aston Villa,364,Liverpool,Liverpool,2,5,REGULAR
 401879189,2026-12-30T20:15Z,FINISHED,2026-27-english-premier-league,,,373,Ipswich Town,Ipswich,363,Chelsea,Chelsea,0,4,REGULAR
-401879182,2027-01-01T20:00Z,SCHEDULED,2026-27-english-premier-league,,,357,Leeds United,Leeds,368,Everton,Everton,,,
+401879182,2027-01-01T20:00Z,FINISHED,2026-27-english-premier-league,,,357,Leeds United,Leeds,368,Everton,Everton,3,1,REGULAR
 401878728,2027-01-02T12:30Z,SCHEDULED,2026-27-english-premier-league,,,331,Brighton & Hove Albion,Brighton,360,Manchester United,Man Utd,,,
 401879185,2027-01-02T15:00Z,SCHEDULED,2026-27-english-premier-league,,,359,Arsenal,Arsenal,373,Ipswich Town,Ipswich,,,
 401879184,2027-01-02T15:00Z,SCHEDULED,2026-27-english-premier-league,,,337,Brentford,Brentford,384,Crystal Palace,C Palace,,,
